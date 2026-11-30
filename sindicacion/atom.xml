@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+    <title>David Márquez Núñez - Portfolio</title>
+    <subtitle>Portfolio personal de David Márquez, estudiante de ASIR</subtitle>
+    <link href="https://tudominio.com/atom.xml" rel="self" type="application/atom+xml" />
+    <link href="https://tudominio.com/" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/</id>
+    <updated>2026-11-27T12:00:00+01:00</updated>
+    <author>
+        <name>David Márquez Núñez</name>
+        <email>davidmarqueznunez@gmail.com</email>
+    </author>
+
+    <entry>
+        <title>Sobre mí</title>
+        <link href="https://tudominio.com/index.html" />
+        <id>https://tudominio.com/index.html</id>
+        <updated>2026-11-27T12:00:00+01:00</updated>
+        <summary>Presentación personal: quién soy, qué estudio y qué me motiva.</summary>
+    </entry>
+
+    <entry>
+        <title>Estudios</title>
+        <link href="https://tudominio.com/estudios.html" />
+        <id>https://tudominio.com/estudios.html</id>
+        <updated>2026-11-27T12:00:00+01:00</updated>
+        <summary>Mi formación: Bachillerato de Ciencias Tecnológicas y CFGS ASIR.</summary>
+    </entry>
+
+    <entry>
+        <title>Aficiones</title>
+        <link href="https://tudominio.com/aficiones.html" />
+        <id>https://tudominio.com/aficiones.html</id>
+        <updated>2026-11-27T12:00:00+01:00</updated>
+        <summary>Running, trail running, ciclismo y gimnasio.</summary>
+    </entry>
+
+    <entry>
+        <title>Contacto</title>
+        <link href="https://tudominio.com/contacto.html" />
+        <id>https://tudominio.com/contacto.html</id>
+        <updated>2026-11-27T12:00:00+01:00</updated>
+        <summary>Cómo contactar conmigo por correo electrónico.</summary>
+    </entry>
+</feed>
